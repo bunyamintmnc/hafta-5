@@ -1,0 +1,7 @@
+insert into urunler (urun_id, urun_adi, kategori_id)
+values (2, ekmek, 5);
+
+select * from kategoriler
+
+update musteriler
+set ad = ali, soyad = ali, ev_tel = 123

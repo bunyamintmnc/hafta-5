@@ -1,0 +1,11 @@
+insert into urunler (urun_id, urun_adi, kategori_id, firma_id, alis_fiyat, satis_fiyat)
+values (2, e, 5, 3, 1, 6);
+
+select * from kategoriler
+
+update kategoriler
+set kategori_id = 1, kategori_adi = b, kdv_orani = 1
+
+WHERE condition;
+
+DELETE

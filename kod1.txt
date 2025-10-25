@@ -1,0 +1,45 @@
+create database bakkal;
+go
+use bakkal;
+go
+create table urunler(
+urun_id int primary key,
+urun_adi varchar,
+kategori_id int,
+firma_id int,
+alis_fiyat int,
+satis_fiyat int);
+
+create table siparis_detay(
+siparis_id int primary key,
+urun_id int,
+adet int);
+
+create table siparisler(
+siparis_id int primary key,
+tarih date,
+musteri_id int);
+
+create table musteriler(
+musteri_id int primary key,
+ad varchar,	
+soyad varchar,
+ev_tel int,
+is_tel int,
+cep_tel int,
+epostaadr varchar,
+adres varchar);
+
+create table firmalar(
+firma_id int primary key,
+firma_adi varchar,
+adres varchar,
+tel int,
+fax int,
+epostaadr varchar);
+
+create table kategoriler(
+kategori_id int primary key,
+kategori_adi varchar,
+kdv_orani int);
+
